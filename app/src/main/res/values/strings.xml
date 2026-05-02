@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">MyTodoListApp</string>
+    <string name="new_task_hint">Новая задача</string>
+    <string name="add_task_button">Добавить</string>
+    <string name="delete_task_title">Удалить задачу</string>
+    <string name="delete_task_confirmation">Вы уверены, что хотите удалить эту задачу: \"%s\"?</string>
+    <string name="delete_button">Удалить</string>
+    <string name="cancel_button">Отмена</string>
+    <string name="delete_icon_description">Удалить</string>
+    <string name="task_statistics">Статистика задач</string>
+</resources>
